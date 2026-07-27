@@ -102,8 +102,8 @@ The paper also introduces **PR-Bench**, a referring expression comprehension ben
 for diagnosing the perception-reasoning gap in multimodal grounding models. PR-Bench
 contains 6,000 curated image-expression pairs across six categories:
 
-- perception-oriented: **Attribute**, **Position**, and **Interaction**;
-- reasoning-oriented: **Relation**, **Commonsense**, and **Rejection**.
+- Visual-cue Perception: **Attribute**, **Position**, and **Interaction**;
+- Compositional Reasoning: **Relation**, **Commonsense**, and **Rejection**.
 
 PR-Bench is a benchmark contribution of the Motto paper, while this repository focuses
 primarily on the Motto model and its inference code.
