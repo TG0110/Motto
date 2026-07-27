@@ -1,0 +1,56 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+conda/
+
+# Local model weights and checkpoints
+model/
+outputs/
+output/
+checkpoints/
+checkpoint-*/
+**/checkpoint-*/
+**/runs/
+
+# Large ML artifacts
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+*.h5
+*.npz
+
+# Training and evaluation logs
+*.log
+*.out
+logs/
+log/
+wandb/
+tensorboard/
+events.out.tfevents.*
+
+# Generated visualizations and ad-hoc inference outputs
+vis_auto_trigger.jpg
+*.pred.json
+*.pred.jsonl
+predictions/
+results/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.agents/
