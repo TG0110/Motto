@@ -90,17 +90,6 @@ Run single-image grounding with:
 python tools/infer_one.py \
   --checkpoint_path /path/to/motto-checkpoint \
   --image_path /path/to/image.jpg \
-  --phrase "the person wearing a red jacket" \
-  --output_path outputs/prediction.jpg
-```
-
-The default prompt asks the model to locate the target phrase in the input image. A
-complete custom prompt can be supplied with `--question`:
-
-```bash
-python tools/infer_one.py \
-  --checkpoint_path /path/to/motto-checkpoint \
-  --image_path /path/to/image.jpg \
   --question "Which object would be used to protect someone from the rain?" \
   --output_path outputs/reasoning_prediction.jpg
 ```
