@@ -1,7 +1,7 @@
 # Mixture-of-Thought-Tokens: Unifying Perception and Reasoning for Free-form Multimodal Grounding
 
 <p align="center">
-  <a href="https://arxiv.org/"><img src="https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://arxiv.org/abs/2607.24407"><img src="https://img.shields.io/badge/arXiv-2607.24407-b31b1b.svg" alt="arXiv"></a>
   <a href="https://github.com/TG0110/Motto"><img src="https://img.shields.io/badge/Code-GitHub-181717.svg" alt="GitHub"></a>
   <a href="https://tg0110.github.io/prbench.github.io/"><img src="https://img.shields.io/badge/PR--Bench-Project%20Page-2ea44f.svg" alt="PR-Bench Project Page"></a>
   <a href="https://huggingface.co/datasets/thisis1go/PR-Bench"><img src="https://img.shields.io/badge/PR--Bench-Hugging%20Face-ffcc4d.svg" alt="PR-Bench on Hugging Face"></a>
@@ -15,6 +15,15 @@
   <a href="#pr-bench">PR-Bench</a> ·
   <a href="#citation">Citation</a>
 </p>
+
+## News 🎉
+- **[2026-07-27]** We released the official implementation of **Motto**.
+
+* **[2026-07-25]** We released the official **[PR-Bench evaluation code](https://github.com/TG0110/PR-Bench)** and **[evaluation data](https://huggingface.co/datasets/thisis1go/PR-Bench)**, including evaluation scripts, images, and annotations. We welcome researchers to evaluate their models on PR-Bench.
+
+* **[2026-07-23]** We launched the official **[PR-Bench leaderboard](https://tg0110.github.io/prbench.github.io/)** for tracking and comparing model performance on the benchmark.
+
+- **[2026-07-11]** Our paper **"Mixture-of-Thought-Tokens: Unifying Perception and Reasoning for Free-form Multimodal Grounding"** has been accepted by **ACM Multimedia 2026 (ACM MM 2026)**.
 
 ## Overview
 
