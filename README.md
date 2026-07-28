@@ -25,7 +25,7 @@
 
 - **[2026-07-11]** Our paper **"Mixture-of-Thought-Tokens: Unifying Perception and Reasoning for Free-form Multimodal Grounding"** has been accepted by **ACM Multimedia 2026 (ACM MM 2026)**.
 
-## Overview
+## Overview 🔍
 
 **Motto** (Mixture-of-Thought-Tokens) is a unified framework for free-form multimodal
 grounding. It is designed to bridge the gap between fine-grained visual perception
@@ -50,7 +50,7 @@ inference pipeline. It is the official code repository for the paper
 **“Mixture-of-Thought-Tokens: Unifying Perception and Reasoning for Free-form
 Multimodal Grounding.”**
 
-## Release Status
+## Release Status 🚀
 
 | Component | Status |
 | --- | --- |
@@ -61,7 +61,7 @@ Multimodal Grounding.”**
 | PR-Bench evaluation toolkit | Available |
 
 
-## Installation
+## Installation ⚙️
 
 Create a Python environment and install the runtime dependencies:
 
@@ -82,7 +82,7 @@ cd Motto
 The exact dependency versions used for the official checkpoints will be published
 together with the model release.
 
-## Inference
+## Inference 🤖
 
 Run single-image grounding with:
 
@@ -105,7 +105,7 @@ python tools/infer_one.py \
   --output_path outputs/reasoning_prediction.jpg
 ```
 
-## PR-Bench
+## PR-Bench 📊
 
 The paper also introduces **PR-Bench**, a referring expression comprehension benchmark
 for diagnosing the perception-reasoning gap in multimodal grounding models. PR-Bench
@@ -121,7 +121,7 @@ primarily on the Motto model and its inference code.
 - [PR-Bench repository](https://github.com/TG0110/PR-Bench)
 - [PR-Bench dataset on Hugging Face](https://huggingface.co/datasets/thisis1go/PR-Bench)
 
-## Citation
+## Citation 📚
 
 If you find Motto or PR-Bench useful in your research, please cite our paper.
 
@@ -134,7 +134,7 @@ If you find Motto or PR-Bench useful in your research, please cite our paper.
 }
 ```
 
-## Contact
+## Contact ✉️
 
 For questions about Motto, PR-Bench, or benchmark submissions, please contact:
 
