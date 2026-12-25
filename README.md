@@ -115,11 +115,12 @@ primarily on the Motto model and its inference code.
 If you find Motto or PR-Bench useful in your research, please cite our paper.
 
 ```bibtex
-@article{gao2026motto,
-  title   = {Mixture-of-Thought-Tokens: Unifying Perception and Reasoning for Free-form Multimodal Grounding},
-  author  = {Gao, Tianyi and Fang, Han and Ding, Tianyi and Li, Hao and Wei, Xin and Sun, Hongbo and Dong, Xiaodong and Yuan, Ye and Xu, Jinglin and Liang, Kongming and Sun, Hao and Xin, Jingmin},
-  journal = {arXiv preprint arXiv:2607.24407},
-  year    = {2026}
+@inproceedings{gao2026mixture,
+  title={Mixture-of-thought-tokens: Unifying perception and reasoning for free-form multimodal grounding},
+  author={Gao, Tianyi and Fang, Han and Ding, Tianyi and Li, Hao and Wei, Xin and Sun, Hongbo and Dong, Xiaodong and Yuan, Ye and Xu, Jinglin and Liang, Kongming and others},
+  booktitle={Proceedings of the 34th ACM International Conference on Multimedia},
+  pages={2295--2304},
+  year={2026}
 }
 ```
 
